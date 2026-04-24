@@ -1,0 +1,4 @@
+llama-index
+OpenAPI
+PyPDF
+python-dotenv
